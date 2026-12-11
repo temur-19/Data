@@ -1,0 +1,5 @@
+Instruction Type,Count,CPI,Total Cycles
+ALU,1210.0,4,4840.0
+LDUR,330.0,5,1650.0
+STUR,330.0,4,1320.0
+Branch,330.0,3,990.0
