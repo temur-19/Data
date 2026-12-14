@@ -86,6 +86,6 @@ df = pd.DataFrame(data)
 print("\nINSTRUCTION ANALYSIS")
 print(df.to_string(index=False))
 
-df.to_csv("dgbf/natijalar.csv", index=False)
+df.to_csv("natijalar.csv", index=False)
 
 print("\nNatijalar natijalar.csv fayliga saqlandi.")
