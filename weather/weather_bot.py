@@ -24,7 +24,7 @@ from dotenv import load_dotenv
 GEO_SEARCH_URL = "https://geocoding-api.open-meteo.com/v1/search"
 GEO_GET_URL = "https://geocoding-api.open-meteo.com/v1/get"
 FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
-CACHE_TTL = 30 * 60  # 30 daqiqa
+CACHE_TTL = 30 * 60 
 
 DAILY_FIELDS = (
     "weather_code,temperature_2m_max,temperature_2m_min,"
@@ -34,7 +34,6 @@ DAILY_FIELDS = (
     "wind_speed_10m_max,wind_gusts_10m_max,sunrise,sunset"
 )
 
-# O'zbekcha yozilgan nomlarni qidiruv topadigan ko'rinishga o'tkazish
 ALIASES = {
     "toshkent": "Tashkent", "samarqand": "Samarkand", "buxoro": "Bukhara",
     "andijon": "Andijan", "farg'ona": "Fergana", "fargona": "Fergana",
