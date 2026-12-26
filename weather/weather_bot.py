@@ -238,3 +238,16 @@ async def main() -> None:
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO)
     asyncio.run(main())
+
+def send_daily_forecast(bot: Bot, session: aiohttp.ClientSession, city_id: int) -> None:
+    """Har kuni soat 07:00 da foydalanuvchilarga ob-havo xabarini yuboradi."""
+    async def send():
+        try:
+            city, days = await load_forecast(session, city_id)
+            message = render(city, days, "all")
+            await bot.send_message(chat_id=city_id, text=message, reply_markup=keyboard(city["id"], "all"))
+        except Exception as e:
+            logging.error(f"Xabar yuborishda xato: {e}")
+    asyncio.create_task(send())
+
+    
