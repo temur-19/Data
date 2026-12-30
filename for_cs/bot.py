@@ -22,3 +22,12 @@ def send_files(chat_id, files):
             print(response.json())
 send_files(CHAT_ID, files)
 
+def get_code(chat_id):
+    import requests
+    url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
+    requests.post(url, json={
+    "chat_id": chat_id,
+    "text": f"Tayyor"
+})
+
+
