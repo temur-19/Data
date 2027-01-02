@@ -31,3 +31,7 @@ def get_code(chat_id):
 })
 
 
+def main():
+    get_code(CHAT_ID)
+
+
